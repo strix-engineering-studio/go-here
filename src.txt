@@ -1,0 +1,380 @@
+ Volume in drive P is New Volume
+ Volume Serial Number is FC06-7E96
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src
+
+[.]          [components] [features]   [prisma]     
+[..]         [content]    [hooks]      proxy.ts     
+[app]        [design]     [lib]        [types]      
+               1 File(s)            666 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app
+
+[.]                       favicon.ico               [products]
+[..]                      globals.css               [project-inquiry]
+[about]                   icon.tsx                  robots.ts
+[admin]                   [insights]                [services]
+[api]                     layout.tsx                sitemap.ts
+apple-icon.tsx            [llms.txt]                [system-design-framework]
+[architecture-philosophy] manifest.ts               [systems]
+[blog]                    not-found.tsx             [technology-decisions]
+[business]                [open-source]             [uses]
+[capabilities]            opengraph-image.tsx       [work]
+[case-studies]            page.tsx                  
+[contact]                 [partners]                
+[engineering-principles]  [process]                 
+              11 File(s)         23,348 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\about
+
+[.]        [..]       page.tsx   
+               1 File(s)          3,031 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\admin
+
+[.]        [..]       [login]    page.tsx   
+               1 File(s)          1,268 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\admin\login
+
+[.]        [..]       page.tsx   
+               1 File(s)          4,831 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\api
+
+[.]       [..]      [admin]   [contact] 
+               0 File(s)              0 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\api\admin
+
+[.]          [..]         [login]      [logout]     [[resource]] 
+               0 File(s)              0 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\api\admin\login
+
+[.]        [..]       route.ts   
+               1 File(s)            916 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\api\admin\logout
+
+[.]        [..]       route.ts   
+               1 File(s)            431 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\api\admin\[resource]
+
+[.]        [..]       route.ts   
+               1 File(s)          7,286 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\api\contact
+
+[.]        [..]       route.ts   
+               1 File(s)          8,942 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\architecture-philosophy
+
+[.]        [..]       page.tsx   
+               1 File(s)            683 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\blog
+
+[.]                                [[slug]]
+[..]                               
+[nestjs-architecture-for-startups] 
+               0 File(s)              0 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\blog\nestjs-architecture-for-startups
+
+[.]        [..]       page.tsx   
+               1 File(s)            165 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\blog\[slug]
+
+[.]        [..]       page.tsx   
+               1 File(s)            207 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\business
+
+[.]      [..]     [[slug]] 
+               0 File(s)              0 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\business\[slug]
+
+[.]        [..]       page.tsx   
+               1 File(s)          6,061 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\capabilities
+
+[.]        [..]       page.tsx   
+               1 File(s)          3,254 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\case-studies
+
+[.]        [..]       page.tsx   [[slug]]   
+               1 File(s)          2,528 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\case-studies\[slug]
+
+[.]        [..]       page.tsx   
+               1 File(s)          1,678 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\contact
+
+[.]        [..]       page.tsx   
+               1 File(s)          4,019 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\engineering-principles
+
+[.]        [..]       page.tsx   
+               1 File(s)            681 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\insights
+
+[.]        [..]       page.tsx   [[slug]]   
+               1 File(s)            955 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\insights\[slug]
+
+[.]        [..]       page.tsx   
+               1 File(s)          2,533 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\llms.txt
+
+[.]        [..]       route.ts   
+               1 File(s)          1,425 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\open-source
+
+[.]        [..]       page.tsx   [[slug]]   
+               1 File(s)          2,135 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\open-source\[slug]
+
+[.]        [..]       page.tsx   
+               1 File(s)          2,358 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\partners
+
+[.]        [..]       page.tsx   
+               1 File(s)          1,587 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\process
+
+[.]        [..]       page.tsx   
+               1 File(s)            568 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\products
+
+[.]        [..]       page.tsx   [[slug]]   
+               1 File(s)          1,602 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\products\[slug]
+
+[.]        [..]       page.tsx   
+               1 File(s)          2,533 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\project-inquiry
+
+[.]        [..]       page.tsx   
+               1 File(s)            478 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\services
+
+[.]        [..]       page.tsx   
+               1 File(s)            115 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\system-design-framework
+
+[.]        [..]       page.tsx   
+               1 File(s)            659 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\systems
+
+[.]        [..]       page.tsx   
+               1 File(s)          1,553 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\technology-decisions
+
+[.]        [..]       page.tsx   
+               1 File(s)            653 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\uses
+
+[.]        [..]       page.tsx   
+               1 File(s)            119 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\app\work
+
+[.]        [..]       page.tsx   
+               1 File(s)            111 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components
+
+[.]                [blog]             [motion]           [social]
+[..]               [case-studies]     [sections]         strix-cursor.tsx
+[3d]               [contact]          [seo]              [ui]
+[admin]            [layout]           [shared]           
+               1 File(s)          5,115 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\3d
+
+[.]          [..]         Hero3D.tsx   
+               1 File(s)          1,458 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\admin
+
+[.]                 [..]                admin-console.tsx   
+               1 File(s)         38,003 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\blog
+
+[.]              [..]             blog-index.tsx   
+               1 File(s)          5,750 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\case-studies
+
+[.]                   case-study-view.tsx   
+[..]                  
+               1 File(s)          8,175 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\contact
+
+[.]                        project-inquiry-form.tsx
+[..]                       
+contact-form.tsx           
+               2 File(s)         18,693 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\layout
+
+[.]                   footer-wordmark.tsx   site-header.tsx
+[..]                  site-footer.tsx       
+               3 File(s)         29,169 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\motion
+
+[.]                [..]               motion-utils.tsx   
+               1 File(s)            207 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\sections
+
+[.]                    home-sections.tsx      work-gallery.tsx
+[..]                   linkedin-section.tsx   
+               3 File(s)         29,105 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\seo
+
+[.]                content-page.tsx   
+[..]               json-ld.tsx        
+               2 File(s)          3,954 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\shared
+
+[.]                   page-shell.tsx        theme-toggle.tsx
+[..]                  pwa-register.tsx      
+command-menu.tsx      section-heading.tsx   
+custom-cursor.tsx     theme-provider.tsx    
+               7 File(s)          9,063 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\social
+
+[.]                 [..]                linkedin-post.tsx   
+               1 File(s)          9,807 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\components\ui
+
+[.]                      button.tsx               thoughtstream-demo.tsx
+[..]                     detail-modal.tsx         
+               3 File(s)         14,872 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\content
+
+[.]    [..]   [blog] 
+               0 File(s)              0 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\content\blog
+
+[.]
+[..]
+ai-systems-that-feel-native.mdx
+nestjs-architecture-for-operational-products.mdx
+scalable-api-ops.mdx
+
+               3 File(s)          1,956 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\design
+
+[.]
+[..]
+screencapture-okinawa-template-webflow-io-2026-05-30-22_31_56.png
+screencapture-okinawa-template-webflow-io-blog-blog-v1-2026-05-30-22_32_44.png
+screencapture-okinawa-template-webflow-io-contact-contact-v2-2026-05-30-22_34_13.png
+screencapture-okinawa-template-webflow-io-home-v2-2026-05-30-22_33_37.png
+screencapture-okinawa-template-webflow-io-pricing-pages-integrations-2026-05-30-22_33_08.png
+screencapture-okinawa-template-webflow-io-pricing-pages-pricing-2026-05-30-22_32_25.png
+THOUGHTSTREAM.md
+thoughtstream.ts
+               8 File(s)     28,911,872 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features
+
+[.]           [auth]        [contact]     [partners]    
+[..]          [caseStudies] [openSource]  [products]    
+               0 File(s)              0 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features\auth
+
+[.]                   get-current-user.ts   
+[..]                  
+               1 File(s)            476 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features\caseStudies
+
+[.]          [..]         service.ts   
+               1 File(s)            568 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features\contact
+
+[.]          [..]         service.ts   
+               1 File(s)            395 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features\openSource
+
+[.]          [..]         service.ts   
+               1 File(s)            402 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features\partners
+
+[.]          [..]         service.ts   
+               1 File(s)            371 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\features\products
+
+[.]          [..]         service.ts   
+               1 File(s)            894 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\hooks
+
+[.]                   useDeviceQuality.ts   
+[..]                  
+               1 File(s)            800 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\lib
+
+[.]                content.ts         seo-content.ts     utils.ts
+[..]               db.ts              seo.ts             
+admin-auth.ts      mongo.ts           site.ts            
+admin-data.ts      prisma.ts          thoughtstream.ts   
+              11 File(s)         38,058 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\prisma
+
+[.]             [..]            schema.prisma   seed.js         
+               2 File(s)          6,576 bytes
+
+ Directory of P:\project\Strix Engineering Studio\go-here\src\types
+
+[.]             [..]            linkedin.d.ts   
+               1 File(s)            118 bytes
+
+     Total Files Listed:
+             103 File(s)     29,225,236 bytes
+             194 Dir(s)  18,793,725,952 bytes free
